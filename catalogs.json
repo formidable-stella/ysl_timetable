@@ -1,0 +1,14 @@
+---
+layout: none
+---
+[
+{% assign first = true %}
+{% for file in site.static_files %}
+  {% assign extension = file.extname | downcase %}
+  {% assign sibling = page.dir | append: file.name %}
+  {% if extension == '.xlsx' and file.path == sibling %}
+    {% unless first %},{% endunless %}{{ file.name | jsonify }}
+    {% assign first = false %}
+  {% endif %}
+{% endfor %}
+]

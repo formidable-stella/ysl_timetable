@@ -1,0 +1,164 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>학기노트 · 연세 로스쿨 시간표</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6fb;color:#172e4d;font:16px/1.45 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}button,input{font:inherit}button{cursor:pointer;color:inherit}header{background:#153659;color:white}.bar,main{max-width:1460px;margin:auto;padding:0 clamp(16px,4vw,68px)}.bar{height:62px;display:flex;align-items:center;gap:24px}.brand{font-size:21px;font-weight:800;display:flex;align-items:center;gap:9px}.logo{display:grid;place-items:center;border-radius:7px;background:#cce6ff;color:#17477a;width:31px;height:31px;font-size:27px;line-height:1}.school{border-left:1px solid #6484a5;padding-left:22px;font-size:14px;color:#e2edfa}.intro,.heading{display:flex;align-items:center;justify-content:space-between;gap:10px}.intro{padding:30px 0 23px}.term{font-size:14px;font-weight:700;color:#37649b}.campus{font-size:14px;color:#526781}h1{font-size:clamp(28px,3vw,39px);letter-spacing:-.07em;margin:2px 0 0}h2{font-size:20px;letter-spacing:-.05em;margin:0}.layout{display:grid;grid-template-columns:minmax(280px,32%) minmax(0,1fr);gap:20px;align-items:start;padding-bottom:36px}.panel{background:white;border:1px solid #cfdbeb;border-radius:13px;overflow:hidden}aside{display:flex;flex-direction:column;height:clamp(610px,77vh,850px)}.catalogHead{padding:20px 20px 12px}.search{display:flex;align-items:center;gap:10px;margin:16px 0 13px;border:1px solid #b5c8dd;border-radius:7px;padding:9px 12px;background:#f9fbfe}.search span{display:inline-block;transform:rotate(-45deg);font-size:22px;line-height:1}.search:focus-within{outline:2px solid #3778bc}.search input{min-width:0;width:100%;border:0;outline:none;background:none}.search input::placeholder,small,.meta{color:#526781}small,.meta{font-size:13px}#results{overflow:auto;flex:1;border-top:1px solid #e0e8f2}.result{width:100%;text-align:left;background:white;border:0;border-bottom:1px solid #e5ebf3;padding:14px 20px;display:grid;gap:5px}.result:hover,.result:focus-visible{background:#f2f7fd}.result[aria-pressed=true]{background:#e5effd;box-shadow:inset 3px 0 #386eae}.row{display:flex;align-items:baseline;justify-content:space-between;gap:6px}.tag{font-size:12px;color:#385b86;background:#eaf1fa;padding:2px 6px;border-radius:4px;white-space:nowrap}.course{font-size:17px}#action{border-top:1px solid #cfdbeb;padding:14px 20px;background:#f8fbff}.primary{display:block;margin-top:8px;background:#24568e;color:white;border:0;border-radius:7px;width:100%;padding:10px;font-weight:700}.primary:disabled{background:#dce5ef;color:#53647b;cursor:default}.reason{display:block;color:#93492e}.heading{padding:16px 20px}.legend{font-size:12px;color:#506783;display:flex;align-items:center;gap:5px}.legend i{width:10px;height:10px;border-radius:3px;background:#8cb2df}.legend i+i{margin-left:6px;background:#edf5ff;border:1px dashed #417abb}.scroll{overflow:auto}#grid{display:grid;grid-template-columns:45px repeat(6,minmax(0,1fr));grid-template-rows:32px repeat(13,clamp(32px,4.2vh,46px));min-width:490px}.cell{border-top:1px solid #dce5f1;border-left:1px solid #dce5f1;min-width:0}.label{display:grid;place-items:center;background:#f1f6fc;color:#526781;font-size:13px;font-weight:600}.label:first-child{font-size:12px}.block{z-index:1;margin:2px;border-radius:5px;border-left:3px solid var(--edge);background:var(--tone);color:#1c3557;font-size:12px;line-height:1.25;padding:3px 4px;overflow:hidden;overflow-wrap:anywhere}.block strong{display:block}.preview{z-index:2;background:rgba(230,242,255,.92);border:1.5px dashed #3976b7;color:#2b5484}.basket{margin-top:16px}#num{color:#547094;font-size:14px}#total{font-size:14px;background:#e7f1ff;color:#24528c;padding:4px 10px;border-radius:20px}.empty{text-align:center;color:#526781;padding:14px 12px 24px;font-size:14px}.item{display:flex;align-items:center;gap:12px;padding:12px 20px;border-top:1px solid #dce5f1}.dot{width:10px;height:10px;border-radius:3px;background:var(--edge);flex:none}.item>div{flex:1}.remove{background:white;border:1px solid #c7d6e8;border-radius:5px;font-size:13px;padding:4px 8px}#notice:not(:empty){position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#1c3c61;color:white;border-radius:7px;padding:8px 16px;z-index:8}button:focus-visible{outline:2px solid #3474bc;outline-offset:-2px}@media(max-width:780px){.layout{grid-template-columns:1fr}.intro{padding:18px 0}.school{font-size:12px;padding-left:12px}.bar{gap:12px}aside{height:360px}.catalogHead{padding:12px 16px 8px}.search{margin:8px 0}.heading{padding:14px}.legend{font-size:12px}}
+
+
+section{min-width:0}
+@media(min-width:781px){
+  .layout{grid-template-areas:"catalog schedule" ". basket";row-gap:0}
+  .layout>section{display:contents}
+  .layout>aside{grid-area:catalog;align-self:stretch;height:auto;min-height:0;contain:size}
+  .schedule{grid-area:schedule}
+  .basket{grid-area:basket}
+}
+.catalog-picker{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px 8px;text-align:right}
+.catalog-picker label:first-child{display:flex;align-items:center;gap:8px;min-width:0;font-size:13px;font-weight:650;color:#324f74}
+.catalog-picker select,.filepick{font:600 13px/1.4 system-ui,sans-serif;border-radius:8px;height:36px;cursor:pointer}
+.catalog-picker select{color:#183e74;background:#fff;border:1px solid #a6bddb;padding:0 8px;max-width:min(48vw,23rem);text-overflow:ellipsis}
+.catalog-picker select:hover{border-color:#4778b3}
+.filepick{position:relative;display:inline-flex;align-items:center;background:#24568e;color:#fff;border:1px solid #24568e;padding:0 13px;overflow:hidden}
+.filepick:hover{background:#193f70}
+.filepick input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.filepick:focus-within,.catalog-picker select:focus-visible{outline:2px solid #2474cc;outline-offset:2px}
+#source{flex-basis:100%;color:#516884;font-size:12px;overflow-wrap:anywhere}
+.intro{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"term source" "title picker";gap:2px 16px;padding:22px 0 8px}
+.intro .term{grid-area:term}
+.intro h1{grid-area:title;margin:0}
+.intro #source{grid-area:source;text-align:right}
+.intro .catalog-picker{grid-area:picker}
+@media(max-width:600px){
+  .intro{grid-template-columns:1fr;grid-template-areas:"term" "title" "picker" "source";padding:14px 0 8px}
+}
+.layout[data-loading] aside,.layout[data-loading] .schedule,.layout[data-loading] .basket{visibility:hidden}
+@media(max-width:780px){.layout[data-loading] aside{display:none}.catalog-picker{gap:5px 6px}}
+</style></head><body>
+<header><div class="bar"><div class="brand"><span class="logo" aria-hidden="true">▦</span>학기노트</div><span class="school">연세대학교 법학전문대학원</span></div></header>
+<main><div class="intro"><div class="term"></div><small id="source" role="status"></small><h1>수강 시간표</h1><div class="catalog-picker"><label>수강편람 <select id="book"><option>수강편람 목록.xlsx</option></select></label><label class="filepick">내 파일 선택<input id="local" type="file" accept=".xlsx"></label></div></div>
+<div class="layout"><aside class="panel"><div class="catalogHead"><h2>강의 탐색</h2><label class="search"><span aria-hidden="true">⚲</span><input id="query" type="search" autocomplete="off" aria-label="과목명 또는 교수명 검색" placeholder="과목명 또는 교수명 검색"></label><small id="count"></small></div><div id="results" aria-label="강의 검색 결과"></div><div id="action"><small>강의를 선택해 시간표에 담으세요.</small></div></aside>
+<section><div class="panel schedule"><div class="heading"><h2>나의 시간표</h2><div class="legend"><i></i>담은 강의 <i></i>미리보기</div></div><div class="scroll"><div id="grid" aria-label="월요일부터 토요일까지 1~13교시 시간표"></div></div></div>
+<div class="panel basket"><div class="heading"><h2>담은 강의 <span id="num"></span></h2><b id="total"></b></div><div id="saved"></div></div></section></div><div id="notice" role="status" aria-live="polite"></div></main><script src="vendor/xlsx.full.min.js"></script><script src="catalog.js"></script><script>
+let courses=[], key="";
+const $ = id => document.getElementById(id);
+const days = [...'월화수목금토'];
+const colors = [['#d8eaff','#5488c3'],['#dff2fb','#4790af'],['#e1e7ff','#7386cb'],['#d5e8ee','#528392'],['#e0ecfa','#6587ac'],['#d6e7fb','#467ab4']];
+let chosen = null, hover = null, timer;
+let saved = [];
+function el(tag,cls,txt) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (txt !== undefined) n.textContent = txt;
+  return n;
+}
+function collision(c) {
+  return saved.find(s => s.slots.some(slot => c.slots.includes(slot)));
+}
+function showCatalog(term, list) {
+  courses=list;
+  const semester=term.match(/^(\d{4})\s*(?:학년도?|[-./])\s*(\d)\s*(?:학기)?$/);
+  key='hakginote:yonsei-law:'+(semester?semester.slice(1).join('-'):term);
+  chosen=null; hover=null; saved=[]; $('query').value='';
+  clearTimeout(timer); $('notice').textContent='';
+  document.querySelector('.term').textContent=term;
+  const byId=new Map(list.map(c=>[c.id,c]));
+try {
+  for (const id of JSON.parse(localStorage.getItem(key) || '[]')) {
+    const c = byId.get(id);
+    if (c && !saved.includes(c) && !collision(c)) saved.push(c);
+  }
+} catch {}
+  renderList();renderBasket();
+}
+function tell(text) {
+  clearTimeout(timer); $('notice').textContent=text;
+  timer=setTimeout(()=> $('notice').textContent='',3000);
+}
+function commit(message) {
+  try { localStorage.setItem(key,JSON.stringify(saved.map(c=>c.id))); }
+  catch { message += ' · 이 브라우저에서는 자동 저장할 수 없습니다.'; }
+  renderList(); renderBasket(); draw(); tell(message);
+}
+function color(n,c) {
+  const pair=colors[courses.indexOf(c)%colors.length];
+  n.style.setProperty('--tone',pair[0]); n.style.setProperty('--edge',pair[1]);
+}
+function paint(c,preview) {
+  for (const [col,day] of days.entries()) {
+    const times=c.slots.filter(s=>s.startsWith(day)).map(s=>Number(s.slice(1))).sort((a,b)=>a-b);
+    for (let i=0;i<times.length;i++) {
+      const start=times[i];
+      while (times[i+1]===times[i]+1) i++;
+      const length=times[i]-start+1;
+      const n=el('div','block'+(preview?' preview':''));
+      n.style.gridColumn=col+2; n.style.gridRow=(start+1)+' / span '+length;
+      n.append(el('strong','',c.name));
+      if(length>1) n.append(el('span','',c.prof+' · '+c.room));
+      n.title=[c.name,c.prof,c.time,c.room].join(' · '); color(n,c);
+      $('grid').append(n);
+    }
+  }
+}
+function draw() {
+  $('grid').querySelectorAll('.block').forEach(n=>n.remove());
+  saved.forEach(c=>paint(c,false));
+  const preview=hover || chosen;
+  if(preview && !saved.includes(preview)) paint(preview,true);
+}
+for(let row=0;row<=13;row++) for(let col=0;col<=6;col++) {
+  const n=el('div','cell'+(!row || !col?' label':''),!row?(col?days[col-1]:'교시'):!col?row:'');
+  n.style.gridArea=(row+1)+' / '+(col+1); $('grid').append(n);
+}
+function action() {
+  const box=$('action'); box.replaceChildren();
+  if(!chosen){box.append(el('small','','강의를 선택해 시간표에 담으세요.'));return;}
+  const c=chosen, added=saved.includes(c), clash=collision(c);
+  box.append(el('strong','',c.name+' · '+c.id.split('-')[1]+'분반'));
+  if(!added && clash) {
+    const overlap=c.slots.filter(s=>clash.slots.includes(s)).join(', ');
+    box.append(el('small','reason',clash.name+' 수업과 '+overlap+'교시가 겹칩니다.'));
+  }
+  const btn=el('button','primary',added?'이미 담은 강의':clash?'시간 중복으로 담기 불가':'+ 시간표에 담기');
+  btn.disabled=added || !!clash;
+  btn.onclick=()=>{if(!saved.includes(c) && !collision(c)){saved.push(c);commit(c.name+' 강의를 담았습니다.');}};
+  box.append(btn);
+}
+const norm=s=>s.normalize('NFKC').replace(/\s+/g,'').toLowerCase();
+function renderList() {
+  const q=norm($('query').value);
+  const hits=courses.filter(c=>norm(c.name).includes(q)||norm(c.prof).includes(q));
+  if(!hits.includes(chosen)) chosen=null;
+  hover=null;
+  $('count').textContent=(q?'검색 결과 ':'전체 ')+hits.length+'개 강의';
+  const list=$('results'); list.replaceChildren();
+  if(!hits.length) list.append(el('p','empty','검색 결과가 없습니다.'));
+  for(const c of hits) {
+    const n=el('button','result'), row=el('div','row');
+    row.append(el('strong','course',c.name),el('span','tag',saved.includes(c)?'담음':c.group));
+    n.append(row,el('div','meta',c.prof+' · '+c.id.split('-')[1]+'분반 · '+c.credits+'학점'),el('div','meta',c.time+'  |  '+c.room));
+    n.setAttribute('aria-pressed',String(c===chosen));
+    n.onmouseenter=n.onfocus=()=>{hover=c;draw();};
+    n.onmouseleave=n.onblur=()=>{if(hover===c){hover=null;draw();}};
+    n.onclick=()=>{
+      chosen=c;list.querySelector('[aria-pressed="true"]')?.setAttribute('aria-pressed','false');
+      n.setAttribute('aria-pressed','true');action();draw();
+    };
+    list.append(n);
+  }
+  action();draw();
+}
+function renderBasket() {
+  $('num').textContent=saved.length;
+  $('total').textContent='총 '+saved.reduce((a,c)=>a+c.credits,0)+'학점';
+  $('saved').replaceChildren();
+  if(!saved.length) $('saved').append(el('div','empty','담은 강의가 없습니다.'));
+  for(const c of saved) {
+    const row=el('div','item'), info=el('div'), dot=el('span','dot');
+    color(dot,c);info.append(el('strong','',c.name),el('div','meta',[c.prof,c.id.split('-')[1]+'분반',c.time].join(' · ')));
+    const remove=el('button','remove','삭제');
+    remove.setAttribute('aria-label',c.name+' '+c.id.split('-')[1]+'분반 삭제');
+    remove.onclick=()=>{saved=saved.filter(s=>s!==c); chosen=null;commit(c.name+' 강의를 삭제했습니다.');};
+    row.append(dot,info,el('small','',c.credits+'학점'),remove);$('saved').append(row);
+  }
+}
+$('query').addEventListener('input',renderList);
+renderList();renderBasket();
+initCatalogPicker(showCatalog);
+</script></body></html>
